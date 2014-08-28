@@ -2,6 +2,17 @@
 
 ## 1.x
 
+### 1.2.1
+**Breaking change for Data.HashFunction.CRC only.**
+* Update namespacing for CRC standards implementations:   
+    System.Data.HashFunction to System.Data.HashFunction.**CRCStandards**.
+* Update name and parent of CRC settings type:  
+    System.Data.HashFunction.**CRCSettings** to System.Data.HashFunction.**CRC.Setting**.
+* Update parent of CRC standards enum:  
+    System.Data.HashFunction.**CRCStandards**.Standard to System.Data.HashFunction.**CRC**.Standard.
+* Update parent of CRC standards dictionary:  
+    System.Data.HashFunction.**CRCStandards**.Standards to System.Data.HashFunction.**CRC**.Standards.
+
 ### 1.1.1
 **Breaking change.**
 * IHashFunction made immutable to allow for better thread safety.
