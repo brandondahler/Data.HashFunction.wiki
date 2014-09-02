@@ -2,6 +2,10 @@
 
 ## 1.x
 
+### 1.3.1
+* Added xxHash's 64-bit implementation.
+* Re-added the ability to specify an initialization value for xxHash.
+
 ### 1.2.1
 **Breaking change for Data.HashFunction.CRC only.**
 * Update namespacing for CRC standards implementations:   
