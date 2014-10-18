@@ -2,6 +2,11 @@
 
 ## 1.x
 
+### 1.4.1
+**Breaking change for custom hash function implementations relying on System.Data.HashFunction.HashFunctionBase**
+* Added async support for all possible implementations.
+* Added new interface IHashFunctionAsync to denote async-enabled hash functions.
+
 ### 1.3.1
 * Added xxHash's 64-bit implementation.
 * Re-added the ability to specify an initialization value for xxHash.
