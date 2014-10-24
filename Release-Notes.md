@@ -2,6 +2,9 @@
 
 ## 1.x
 
+### 1.4.2
+* Modified UnifiedData to increase performance.
+
 ### 1.4.1
 **Breaking change for custom hash function implementations that rely on HashFunctionBase only.**
 * Added async support for all possible implementations.
