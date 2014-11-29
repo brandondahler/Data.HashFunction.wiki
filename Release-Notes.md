@@ -2,6 +2,12 @@
 
 ## 1.x
 
+### 1.5.2
+* Minor modifications to allow packaging of a framework v4.0 version alongside the existing framework v4.5 version.
+
+### 1.5.1
+* Add sugar methods as extensions methods on top of IHashFunction.
+
 ### 1.4.2
 * Modified UnifiedData to increase performance.
 
