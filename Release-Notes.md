@@ -2,6 +2,10 @@
 
 ## 1.x
 
+### 1.6.1
+* Add Blake2B
+* Rearrange project structure and build process.
+
 ### 1.5.2
 * Minor modifications to allow packaging of a framework v4.0 version alongside the existing framework v4.5 version.
 
