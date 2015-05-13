@@ -2,6 +2,10 @@
 
 ## 1.x
 
+### 1.7.1
+* Rename NuGet package System.Data.HashFunction.Blake2B to System.Data.HashFunction.Blake2
+* Add NuGet package System.Data.HashFunction.Interfaces to contain IHashFunction{,Async} interfaces.
+
 ### 1.6.1
 * Add Blake2B
 * Rearrange project structure and build process.
