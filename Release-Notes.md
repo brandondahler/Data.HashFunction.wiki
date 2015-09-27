@@ -3,8 +3,8 @@
 ## 1.x
 
 ### 1.8.1 (**Breaking Changes Present**)
-* Pull Request #18 - Fix bug in MurmurHash3 128-bit implementation that produced incorrect hash values when the input's length was greater than 31 and the UnifiedData.ForEachGroupAsync function provided more than a single group at a time (always for byte array inputs, stream-implementation specific for streams).
-* Issue #16, Pull Request #17 - Fix bug in xxHash 64-bit implementation that produced incorrect hash values when the input's length was divisible by 4.
+* [Pull Request #18](https://github.com/brandondahler/Data.HashFunction/pull/18) - Fix bug in MurmurHash3 128-bit implementation that produced incorrect hash values when the input's length was greater than 31 and the UnifiedData.ForEachGroupAsync function provided more than a single group at a time (always for byte array inputs, stream-implementation specific for streams).
+* [Issue #16](https://github.com/brandondahler/Data.HashFunction/issues/16), [Pull Request #17](https://github.com/brandondahler/Data.HashFunction/pull/17) - Fix bug in xxHash 64-bit implementation that produced incorrect hash values when the input's length was divisible by 4.
 
 ### 1.7.1
 * Rename NuGet package System.Data.HashFunction.Blake2B to System.Data.HashFunction.Blake2
