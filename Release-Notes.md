@@ -5,6 +5,7 @@
 ### 1.8.2{,.1}
 * [Pull Request #21](https://github.com/brandondahler/Data.HashFunction/pull/21) - Net40 Async
    * Minor changes to make building *.Net40Async packages possible, no functionality changes.
+* 1.8.2.1 required to update dependencies when fixing net40 issue with Data.HashFunction.Interfaces
 
 ### 1.8.1 (**Breaking Changes Present**)
 * [Pull Request #18](https://github.com/brandondahler/Data.HashFunction/pull/18) - Fix bug in MurmurHash3 128-bit implementation that produced incorrect hash values when the input's length was greater than 31 and the UnifiedData.ForEachGroupAsync function provided more than a single group at a time (always for byte array inputs, stream-implementation specific for streams).
