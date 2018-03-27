@@ -6,11 +6,11 @@
 * Removed support for NetFramework older than 4.5
 * Added support for Net Core via netstandard packaging, resolves [.NET core support](https://github.com/brandondahler/Data.HashFunction/issues/24)
 * Re-wrote how implementations are accessed and how implementations are instanced, resolves [xxHash - Horrible constructor overload](https://github.com/brandondahler/Data.HashFunction/issues/22)
-** Factory pattern was chosen to limit API surface and to aid use of library in dependency injection scenarios.
+    * Factory pattern was chosen to limit API surface and to aid use of library in dependency injection scenarios.
 * [SpookyHashV2 hashes do not match official implementation](https://github.com/brandondahler/Data.HashFunction/issues/30)
 * [Cancel ComputeHashAsync](https://github.com/brandondahler/Data.HashFunction/issues/27)
 * Return type of ComputeHash{,Async} functions changed to new HashValue class from byte[].
-** Allows for definition of extensions by 3rd parties and definition of built-in utilities for common conversion purposes.
+    * Allows for definition of extensions by 3rd parties and definition of built-in utilities for common conversion purposes.
 
 ## 1.x
 
